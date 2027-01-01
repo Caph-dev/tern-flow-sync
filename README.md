@@ -2,6 +2,8 @@
 
 在 [Tern](https://github.com/stencil-hq/tern) 侧边栏标出**任务已完成、但尚未查看**的标签页。适合同时运行多个任务时，快速找到需要回去查看结果的标签页。
 
+<img src="./screenshot.png" alt="Tern 侧边栏演示：构建通过的标签页以绿色高亮，等待确认的标签页保留原样" width="212">
+
 ## 安装
 
 需要 Tern 和 Git。不需要 OMP、Python 或额外账号。
