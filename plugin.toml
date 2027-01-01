@@ -1,0 +1,6 @@
+schema = 1
+id = "flow-sync"
+name = "Flow Sync"
+version = "0.1.0"
+description = "Shared wall-clock phase for the sidebar running ring."
+window = "window.luau"
